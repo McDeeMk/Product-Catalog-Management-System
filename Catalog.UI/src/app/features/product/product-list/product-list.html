@@ -1,0 +1,48 @@
+<app-search [origin]="'products'" (searchTriggered)="handleSearch($event)"> </app-search>
+
+<div class="container mt-3">
+  <div *ngIf="!showForm">
+    <button class="btn btn-success mb-3" (click)="addProduct()">Add Product</button>
+    <table class="table table-bordered table-striped">
+      <thead class="table-light">
+        <tr>
+          <th>Id</th>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>SKU</th>
+          <th style="width: 100px">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let product of products">
+          <td>{{ product.id }}</td>
+          <td>{{ product.name }}</td>
+          <td>{{ product.description }}</td>
+          <td>{{ product.categoryId }}</td>
+          <td>{{ product.quantity }}</td>
+          <td>{{ product.price }}</td>
+          <td>{{ product.sku }}</td>
+          <td>
+            <button class="btn btn-sm btn-primary" (click)="editProduct(product)">Edit</button>
+            <button class="btn btn-sm btn-danger pull-right" (click)="deleteProduct(product)">
+              Delete
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div *ngIf="showForm">
+    <app-product-add-edit
+      [product]="selectedProduct"
+      (save)="saveProduct($event)"
+      (cancel)="cancelForm()"
+      [editMode]="editMode"
+    >
+    </app-product-add-edit>
+  </div>
+</div>

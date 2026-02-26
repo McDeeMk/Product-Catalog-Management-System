@@ -1,0 +1,32 @@
+<app-search [origin]="'categories'" (searchTriggered)="handleSearch($event)"> </app-search>
+<div class="container mt-3">
+  <div *ngIf="!showForm">
+    <button class="btn btn-success mb-3" (click)="addCategory()">Add Category</button>
+    <table class="table table-bordered table-striped">
+      <thead class="table-light">
+        <tr>
+          <th>Id</th>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Parent</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let cat of categories">
+          <td>{{ cat.id }}</td>
+          <td>{{ cat.name }}</td>
+          <td>{{ cat.description }}</td>
+          <td>{{ getParentName(cat) }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div *ngIf="showForm">
+    <app-category-add-edit
+      [category]="selectedCategory"
+      (cancel)="cancelForm()"
+    >
+    </app-category-add-edit>
+  </div>
+</div>

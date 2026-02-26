@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProductCatalog.Api/ProductCatalog.Api.csproj" />
+  <Project Path="ProductCatalog.Core/ProductCatalog.Core.csproj" />
+  <Project Path="ProductCatalog.Infrastructure/ProductCatalog.Infrastructure.csproj" />
+  <Project Path="ProductCatalog.Tests/ProductCatalog.Tests.csproj" />
+</Solution>

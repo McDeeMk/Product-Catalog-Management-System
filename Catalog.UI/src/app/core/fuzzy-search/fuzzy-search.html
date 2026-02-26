@@ -1,0 +1,12 @@
+<div class="search-container">
+  <input
+    type="text"
+    [(ngModel)]="searchText"
+    placeholder="Search {{ origin }}..."
+    (keyup.enter)="onSearch()"
+  />
+
+  <button (click)="onSearch()">
+    Search
+  </button>
+</div>

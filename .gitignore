@@ -1,0 +1,17 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Catalog.Api/.vs
+/Catalog.Api/ProductCatalog.Api/bin/Debug/net9.0
+/Catalog.Api/ProductCatalog.Api/obj/Debug/net9.0
+/Catalog.Api/ProductCatalog.Api/obj
+/Catalog.Api/ProductCatalog.Core/bin/Debug/net9.0
+/Catalog.Api/ProductCatalog.Core/obj/Debug/net9.0
+/Catalog.Api/ProductCatalog.Infrastructure/bin/Debug/net9.0
+/Catalog.Api/ProductCatalog.Infrastructure/obj/Debug/net9.0
+/Catalog.Api/ProductCatalog.Infrastructure/obj
+/Catalog.Api/ProductCatalog.Tests/bin/Debug/net9.0
+/Catalog.Api/ProductCatalog.Tests/obj
+/Catalog.UI/.vscode
+/Catalog.Api/ProductCatalog.Core/obj
